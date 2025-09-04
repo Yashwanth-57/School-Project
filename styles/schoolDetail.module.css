@@ -1,0 +1,72 @@
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.image {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;   /* or cover, based on your choice */
+  border-radius: 12px;
+  margin-bottom: 20px;
+  /* box-shadow removed */
+  background-color: #f8f9fa; /* optional, to fill empty space neatly */
+}
+
+
+
+.text {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  color: #444;
+}
+
+.backButton {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s;
+  font-weight: 500;
+}
+
+.backButton:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .text {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,118 @@
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.title {
+  font-size: 2.2rem;              /* bigger */
+  font-weight: 700;               /* bolder */
+  text-align: center;
+  margin-bottom: 25px;
+  color: #007bff;                 /* brand blue */
+  position: relative;             /* for underline effect */
+  letter-spacing: 1px;            /* spacing for elegance */
+  text-transform: uppercase;      /* ALL CAPS look */
+}
+
+/* Subtle underline accent */
+
+
+
+.searchInput {
+  padding: 12px 16px;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 30px;   /* center horizontally */
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s ease-in-out;
+  box-sizing: border-box;  /* 🔑 ensures padding/border are counted in width */
+}
+
+
+.searchInput:focus {
+  border: 1px solid #0070f3;
+  outline: none;
+
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.image {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background-color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.cardBody {
+  padding: 15px;
+}
+
+.schoolName {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.schoolAddress {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.schoolCity {
+  font-size: 14px;
+  color: #0070f3;
+  font-weight: 500;
+}
+.schoolLink {
+  text-decoration: none;
+}
+
+.schoolName {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #007bff;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.schoolName:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+/* For smaller screens */
+
+
+
+
